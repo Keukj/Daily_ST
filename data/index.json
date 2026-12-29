@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-29T07:00+09:00",
- "run_date": "2026-12-29",
+ "run_at": "2026-12-30T07:00+09:00",
+ "run_date": "2026-12-30",
  "new_count": 5,
- "total": 208,
+ "total": 213,
  "months": [
   {
    "month": "2026-12",
-   "count": 150,
+   "count": 155,
    "file": "items/2026-12.json"
   },
   {
@@ -15,10 +15,7 @@
    "file": "items/2026-11.json"
   }
  ],
- "errors": [
-  "뉴스 나무가(ko)",
-  "뉴스 부전전자(ko)"
- ],
+ "errors": [],
  "patents_enabled": false,
- "briefing": "briefings/2026-12-29.json"
+ "briefing": "briefings/2026-12-30.json"
 }
