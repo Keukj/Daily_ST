@@ -1,12 +1,17 @@
 {
- "run_at": "2027-01-01T06:58+09:00",
- "run_date": "2027-01-01",
- "new_count": 8,
- "total": 237,
+ "run_at": "2027-01-02T06:57+09:00",
+ "run_date": "2027-01-02",
+ "new_count": 2,
+ "total": 239,
  "months": [
   {
+   "month": "2027-01",
+   "count": 1,
+   "file": "items/2027-01.json"
+  },
+  {
    "month": "2026-12",
-   "count": 179,
+   "count": 180,
    "file": "items/2026-12.json"
   },
   {
@@ -17,5 +22,5 @@
  ],
  "errors": [],
  "patents_enabled": false,
- "briefing": "briefings/2027-01-01.json"
+ "briefing": "briefings/2027-01-02.json"
 }
